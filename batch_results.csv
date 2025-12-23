@@ -1,0 +1,11 @@
+kic,status,eclipses,depth_change,cliff_eclipse,precursor_eclipse,lead_days,precursor_detected
+2697935,insufficient_data,34,,,,,
+2708156,success,744,-1.7483148512263451,86.0,73.0,24.586536000000002,True
+4069063,success,1205,-7.554828126822848,241.0,78.0,82.20024799999999,True
+4769799,success,65,18.66200534680831,16.0,,,False
+5130380,insufficient_data,32,,,,,
+5653126,insufficient_data,37,,,,,
+5771589,success,108,-10.099681722343833,14.0,,,False
+6148271,success,51,-20.64038817227547,14.0,,,False
+6197038,success,148,-38.10277338089963,26.0,,,False
+6205460,success,383,-2.943852737065318,28.0,,,False
